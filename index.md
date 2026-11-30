@@ -1,4 +1,4 @@
-**[Try the prototype ↓](#try-the-prototype)**
+**[Jump to the prototype ↓](#try-the-prototype)**
 
 [The Problem](#the-problem) ·
 [Who We Designed For](#who-we-designed-for) ·
@@ -256,11 +256,11 @@ The prototype is not a replacement for a bank, the police, or an IT department.
 
 ## Try the Prototype
 
-Four checking workflows, history, lessons, and accessibility settings — all with example data. Tap through the screens below.
+Here's our clickable prototype, made in Figma. Click through the screens below to try it out. All the results use made-up example data.
 
 <iframe title="TrustCheck interactive prototype (Figma)" src="https://embed.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-40&starting-point-node-id=1%3A40&embed-host=share&scaling=scale-down&content-scaling=fixed&hide-ui=1" width="100%" height="800" style="border:0" allowfullscreen loading="lazy"></iframe>
 
-**Start from a specific flow** (opens in Figma):
+**Want to jump straight to one flow?** These open in Figma:
 [Onboarding](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-31&starting-point-node-id=1%3A31) ·
 [Home](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-40&starting-point-node-id=1%3A40) ·
 [Check a message](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-45&starting-point-node-id=1%3A45) ·
@@ -270,4 +270,4 @@ Four checking workflows, history, lessons, and accessibility settings — all wi
 [Error: empty message](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=32-668&starting-point-node-id=32%3A668) ·
 [Error: invalid link](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=32-683&starting-point-node-id=32%3A683)
 
-The prototype can take a few seconds to load.
+It can take a few seconds to load, so give it a moment.
