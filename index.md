@@ -11,7 +11,8 @@
 [Requirements](#requirements) ·
 [Screenshots](#screenshots) ·
 [Limitations](#limitations) ·
-[How This Site Works](#how-this-site-works)
+[How This Site Works](#how-this-site-works) ·
+[All Screens](#all-screens)
 
 ## The Problem
 
@@ -278,3 +279,9 @@ It can take a few seconds to load, so give it a moment.
 This whole page is just one Markdown file (`index.md`) sitting in our GitHub repo, so we barely had to write any HTML. Whenever someone pushes a change to the `main` branch, GitHub Pages runs a tool called Jekyll that turns the Markdown into a normal website, and the update shows up about a minute later.
 
 The design is Cayman, one of the free themes GitHub Pages supports. We picked it in a tiny settings file called `_config.yml`. The prototype above actually lives on Figma, and we embedded it here so you don't have to leave the page to try it.
+
+## All Screens
+
+Here's every screen from our Figma prototype in one image, with each row being one workflow. Click it to open the full size version so you can zoom in.
+
+[![Every screen in the TrustCheck prototype, grouped into rows by workflow](screenshots/all-screens.png)](screenshots/all-screens.png)
