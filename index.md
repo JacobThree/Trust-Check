@@ -157,12 +157,12 @@ Optional: verify, learn, save, or report
 
 **Prototype paths:**
 
-- Suspicious text message: Home → Check Message → Paste → Review → Checking → High Risk → Why? → What should I do?
-- Suspicious link: Home → Check Link → Review domain → Checking → Needs Caution → Explain domain → Verify official site
-- QR scam: Home → Scan QR → Reveal hidden destination → Analyze → High Risk → Explain → Next step
-- Screenshot: Home → Screenshot → Confirm → Reading → Result → Highlight suspicious content
-- Education: Learn → QR Scams → Example → Back to Learn
-- Accessibility: Settings → Increase text size → Return Home → Verify layout still works
+- Suspicious text message: Home -> Check Message -> Paste -> Review -> Checking -> High Risk -> Why? -> What should I do?
+- Suspicious link: Home -> Check Link -> Review domain -> Checking -> Needs Caution -> Explain domain -> Verify official site
+- QR scam: Home -> Scan QR -> Reveal hidden destination -> Analyze -> High Risk -> Explain -> Next step
+- Screenshot: Home -> Screenshot -> Confirm -> Reading -> Result -> Highlight suspicious content
+- Education: Learn -> QR Scams -> Example -> Back to Learn
+- Accessibility: Settings -> Increase text size -> Return Home -> Verify layout still works
 
 ## Requirements
 
