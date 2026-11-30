@@ -1,4 +1,4 @@
-![TrustCheck logo](logo.svg)
+![TrustCheck logo](logo.svg){: width="80" style="display: block; margin: 0 auto;"}
 
 **[Jump to the prototype ↓](#try-the-prototype)**
 
