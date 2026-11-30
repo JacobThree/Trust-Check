@@ -1,0 +1,273 @@
+**[Try the prototype ↓](#try-the-prototype)**
+
+[The Problem](#the-problem) ·
+[Who We Designed For](#who-we-designed-for) ·
+[What We Learned](#what-we-learned) ·
+[Existing Tools](#existing-tools) ·
+[The Gap](#the-gap) ·
+[Design Principles](#design-principles) ·
+[Design Process](#design-process) ·
+[Workflows](#workflows) ·
+[Requirements](#requirements) ·
+[Screenshots](#screenshots) ·
+[Limitations](#limitations)
+
+## The Problem
+
+Many people receive suspicious text messages, emails, QR codes, and links every day.
+
+However, they don't know how to tell whether or not the content is legitimate.
+
+Most existing security tools show things such as certificates, domain names, URL structure, and threat scores. These signals are difficult for non-expert users to interpret.
+
+This is an HCI problem as much as a cybersecurity problem: the hard part is not only detecting a threat, it is helping a person make a decision.
+
+TrustCheck helps bridge this gap by translating technical language into plain language and producing actionable guidance.
+
+## Who We Designed For
+
+We mainly designed this for adults and older adults who may not feel confident with online security.
+
+Secondary users include family members or caregivers helping someone less technical, and general users who only occasionally receive suspicious content.
+
+**Users Need:**
+
+- Plain-language explanations instead of technical terms.
+- One clear recommendation about what to do next.
+- Large text, strong contrast, big touch targets, and optional read-aloud.
+- Simple navigation with one task per screen.
+- Honest answers, including "we could not verify this."
+- A way to verify things independently, such as the official app or website.
+- Confidence that the content they check is handled privately.
+
+**Frustrations:**
+
+- Warnings that use jargon or are too long to read.
+- Not knowing whether to click, reply, pay, or ignore.
+- Feeling embarrassed or blamed for not knowing.
+
+**Accessibility considerations:**
+
+- Layouts must keep working when text size increases.
+- Risk levels never rely on color alone; they use an icon, a text label, and color.
+
+## What We Learned
+
+Many people do not understand technical security language.
+
+Long warnings are often ignored because they are hard to read.
+
+People respond better to clear recommendations than complicated explanations.
+
+QR codes can be risky because the actual destination may be hidden until the code is opened.
+
+People often trust automated security tools more than they should.
+
+## Existing Tools
+
+Browser security warnings can detect suspicious websites, but they often do not explain the problem clearly.
+
+Antivirus software can identify threats, but the messages are usually filled with technical language.
+
+Email spam filters catch many phishing messages, but users still see suspicious content and may not understand how risky it is.
+
+QR scanners open links quickly, but they usually do not explain the risk before the user opens the destination.
+
+Security awareness resources teach general concepts, but they do not help people in the moment when they need quick advice.
+
+## The Gap
+
+**Traditional approach:**
+
+- Detect suspicious content
+- Show a warning
+- Leave the final decision to the user
+
+**TrustCheck approach:**
+
+- Detect suspicious content
+- Explain the warning signs in simple language
+- Show why those signs matter
+- Recommend the safest next step
+- Teach users how to verify the information on their own
+
+## Design Principles
+
+**Recognition over recall:**
+
+- Users are shown clear labels, examples, and options instead of having to remember cybersecurity terms.
+
+**Progressive disclosure:**
+
+- The most important information appears first, while more detailed information is available only when needed.
+
+**Reduced cognitive load:**
+
+- Information is kept short, simple, and easy to act on so users do not feel overwhelmed.
+
+**Visual feedback:**
+
+- When checking a suspicious link, QR code, or message, the interface shows what TrustCheck is analyzing and how confident it is.
+
+**Action before education:**
+
+- Users see what to do first, and read the longer explanation only if they want it.
+
+**Calibrated trust:**
+
+- TrustCheck never says content is "safe". It uses Lower Concern, Needs Caution, High Risk, and Unable to Verify.
+
+## Design Process
+
+We used a design process that included:
+
+- Information architecture: a screen map, route map, user flows, and mock scenario data.
+- Low-fidelity wireframes: every core workflow sketched without visual polish to test navigation and screen count.
+- Design system and high-fidelity screens: typography, spacing, buttons, risk badges, finding cards, and icons, applied to 34 mobile screens.
+- Interactive React prototype and usability review: clickable workflows with simulated analysis, then task-based testing of whether people understand each risk level and know what to do next.
+
+## Workflows
+
+We organized the main user flows around the tasks people want to complete.
+
+This includes checking messages, links, QR codes, and screenshots:
+
+```text
+User sees something suspicious
+↓
+Open TrustCheck
+↓
+Choose content type
+↓
+Paste / scan / upload content
+↓
+Review what will be checked
+↓
+TrustCheck analyzes
+↓
+Result category
+↓
+Why TrustCheck is concerned
+↓
+Recommended next action
+↓
+Optional: verify, learn, save, or report
+```
+
+**Prototype paths:**
+
+- Suspicious text message: Home → Check Message → Paste → Review → Checking → High Risk → Why? → What should I do?
+- Suspicious link: Home → Check Link → Review domain → Checking → Needs Caution → Explain domain → Verify official site
+- QR scam: Home → Scan QR → Reveal hidden destination → Analyze → High Risk → Explain → Next step
+- Screenshot: Home → Screenshot → Confirm → Reading → Result → Highlight suspicious content
+- Education: Learn → QR Scams → Example → Back to Learn
+- Accessibility: Settings → Increase text size → Return Home → Verify layout still works
+
+## Requirements
+
+**Functional requirements:**
+
+- Check a message: paste, type, or pick an example, and flag urgency, requests for money or passwords, gift cards, and suspicious links.
+- Check a link: show the full address before analysis and explain misspellings, shortened links, and company mismatches.
+- Scan a QR code: reveal the destination before the user opens it.
+- Check a screenshot: preview the image, show a reading state, and highlight suspicious text.
+- Show a result for every check with a risk level, the reasons, and a recommended next step.
+- Keep a History of past checks that can be reopened.
+- Provide short, example-based Learn cards on suspicious links, urgent payment requests, QR scams, fake logins, impersonation, and verifying a company.
+- Provide Settings for text size, high contrast, reduced motion, and read-aloud, plus a Privacy and Trust explanation.
+
+**Usability (HCI) requirements:**
+
+- One primary task per screen.
+- Start any check in two taps or fewer from Home.
+- Show the result first and keep details behind a "Why?" action.
+- Avoid jargon, use consistent words (link, warning sign, check, suspicious), and never shame the user.
+
+**Accessibility requirements:**
+
+- Touch targets of about 44 × 44 px or larger.
+- Layouts that still work with larger text.
+- Strong contrast, and risk states shown with an icon, a label, and color.
+- Meaningful labels for screen readers, and reduced-motion support.
+
+**Security and trust requirements:**
+
+- Never display "100% safe" or fake precision such as a percentage chance of a scam.
+- Never tell users to contact a sender using details from the suspicious message.
+- Prefer independent verification, such as opening the official app or typing the website yourself.
+- Always allow an "Unable to Verify" result and a clear error when analysis is unavailable.
+
+**Scope:**
+
+- A mobile-only prototype of about 390 × 844 px with at least 30 screens and four complete checking workflows.
+- Analysis uses predefined scenarios and mock data, with no real detection backend.
+
+## Screenshots
+
+The prototype has 34 planned screens, grouped by task instead of shown in one large grid. These are a selection.
+
+Screens use a calm light theme with a soft blue accent, rounded cards, and large readable text.
+
+### Onboarding
+
+Explains what TrustCheck can check, says plainly that it can be wrong, and lets people set up accessibility before they start.
+
+![Step 2 of 4, What you can check: messages, links, QR codes, and screenshots, each with an icon and a short description](screenshots/s02-what-trustcheck-does.png){: width="220"}
+![Step 3 of 4, TrustCheck helps, but it can be wrong: it points out warning signs and cannot promise anything is safe](screenshots/s03-trust-limits.png){: width="220"}
+![Step 4 of 4, accessibility setup with text size options and switches for high contrast, reduce motion, and read results aloud](screenshots/s04-accessibility-setup.png){: width="220"}
+
+*S02 What TrustCheck Does · S03 Trust & Limits · S04 Accessibility Setup*
+
+### Home and Content Selection
+
+A guided chooser for people who are not sure what kind of content they have. Each option uses everyday words and an example.
+
+![What should I check? Four large cards: someone sent me words, I have a website address, I see a square code to scan, and I have a picture of it](screenshots/s06-what-should-i-check.png){: width="220"}
+
+*S06 What should I check?*
+
+### Results
+
+The result leads with a labeled risk level and one clear action. The reasons come below, and each opens a plain-language explanation.
+
+![High Risk result with the message 'This looks strongly suspicious', a What should I do button, and warning signs listed below](screenshots/s10-result-high-risk.png){: width="220"}
+
+*S10 Message Result (High Risk)*
+
+### Error States
+
+When an image cannot be read, TrustCheck says so, gives tips for a clearer picture, and offers another way to continue.
+
+![Error screen, We could not read this picture, with tips for a clearer picture and buttons to try a different picture or paste the message instead](screenshots/e-03-error-unreadable-picture.png){: width="220"}
+
+*E-03 Unreadable Picture*
+
+## Limitations
+
+TrustCheck may sometimes produce false alarms or miss real threats.
+
+Some users may trust the system too much and rely on it without thinking critically.
+
+Privacy is an important concern, especially when checking links or messages. A real version should store as little as possible.
+
+Some analysis is simulated using predefined scenarios, which means the results may not fully reflect real-world situations.
+
+The prototype is not a replacement for a bank, the police, or an IT department.
+
+## Try the Prototype
+
+Four checking workflows, history, lessons, and accessibility settings — all with example data. Tap through the screens below.
+
+<iframe title="TrustCheck interactive prototype (Figma)" src="https://embed.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-40&starting-point-node-id=1%3A40&embed-host=share&scaling=scale-down&content-scaling=fixed&hide-ui=1" width="100%" height="800" style="border:0" allowfullscreen loading="lazy"></iframe>
+
+**Start from a specific flow** (opens in Figma):
+[Onboarding](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-31&starting-point-node-id=1%3A31) ·
+[Home](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-40&starting-point-node-id=1%3A40) ·
+[Check a message](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-45&starting-point-node-id=1%3A45) ·
+[Check a link](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-58&starting-point-node-id=1%3A58) ·
+[Scan a QR code](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-71&starting-point-node-id=1%3A71) ·
+[Check a screenshot](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=1-82&starting-point-node-id=1%3A82) ·
+[Error: empty message](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=32-668&starting-point-node-id=32%3A668) ·
+[Error: invalid link](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=32-683&starting-point-node-id=32%3A683)
+
+The prototype can take a few seconds to load.
