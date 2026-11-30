@@ -1,3 +1,5 @@
+![TrustCheck logo](logo.svg)
+
 **[Jump to the prototype ↓](#try-the-prototype)**
 
 [The Problem](#the-problem) ·
@@ -285,3 +287,5 @@ The design is Cayman, one of the free themes GitHub Pages supports. We picked it
 Here's every screen from our Figma prototype in one image, with each row being one workflow. Click it to open the full size version so you can zoom in.
 
 [![Every screen in the TrustCheck prototype, grouped into rows by workflow](screenshots/all-screens.png)](screenshots/all-screens.png)
+
+*Icons, including our shield logo, are from [Lucide](https://lucide.dev), a free open-source icon set.*
