@@ -10,7 +10,8 @@
 [Workflows](#workflows) ·
 [Requirements](#requirements) ·
 [Screenshots](#screenshots) ·
-[Limitations](#limitations)
+[Limitations](#limitations) ·
+[How This Site Works](#how-this-site-works)
 
 ## The Problem
 
@@ -271,3 +272,9 @@ Here's our clickable prototype, made in Figma. Click through the screens below t
 [Error: invalid link](https://www.figma.com/proto/MM9PuzobXKfiWwuxxPFsqN/TrustCheck-HCI?page-id=1%3A4&node-id=32-683&starting-point-node-id=32%3A683)
 
 It can take a few seconds to load, so give it a moment.
+
+## How This Site Works
+
+This whole page is just one Markdown file (`index.md`) sitting in our GitHub repo, so we barely had to write any HTML. Whenever someone pushes a change to the `main` branch, GitHub Pages runs a tool called Jekyll that turns the Markdown into a normal website, and the update shows up about a minute later.
+
+The design is Cayman, one of the free themes GitHub Pages supports. We picked it in a tiny settings file called `_config.yml`. The prototype above actually lives on Figma, and we embedded it here so you don't have to leave the page to try it.
