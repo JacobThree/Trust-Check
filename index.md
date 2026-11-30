@@ -125,8 +125,8 @@ We used a design process that included:
 
 - Information architecture: a screen map, route map, user flows, and mock scenario data.
 - Low-fidelity wireframes: every core workflow sketched without visual polish to test navigation and screen count.
-- Design system and high-fidelity screens: typography, spacing, buttons, risk badges, finding cards, and icons, applied to 34 mobile screens.
-- Interactive React prototype and usability review: clickable workflows with simulated analysis, then task-based testing of whether people understand each risk level and know what to do next.
+- Design system and high-fidelity screens: typography, spacing, buttons, risk badges, finding cards, and icons, applied to 72 mobile screens.
+- Interactive Figma prototype: clickable workflows with simulated analysis, designed to test whether people understand each risk level and know what to do next.
 
 ## Workflows
 
@@ -206,7 +206,7 @@ Optional: verify, learn, save, or report
 
 ## Screenshots
 
-The prototype has 34 planned screens, grouped by task instead of shown in one large grid. These are a selection.
+The prototype has 72 screens, grouped by task. These are a selection, and every screen is shown in [All Screens](#all-screens) at the bottom of the page.
 
 Screens use a calm light theme with a soft blue accent, rounded cards, and large readable text.
 
