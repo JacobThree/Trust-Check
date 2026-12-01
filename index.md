@@ -9,12 +9,14 @@
 [The Gap](#the-gap) ·
 [Design Principles](#design-principles) ·
 [Design Process](#design-process) ·
+[Sketches](#sketches) ·
 [Workflows](#workflows) ·
 [Requirements](#requirements) ·
 [Screenshots](#screenshots) ·
 [Limitations](#limitations) ·
 [How This Site Works](#how-this-site-works) ·
-[All Screens](#all-screens)
+[All Screens](#all-screens) ·
+[References](#references)
 
 ## The Problem
 
@@ -30,7 +32,7 @@ TrustCheck helps bridge this gap by translating technical language into plain la
 
 ## Who We Designed For
 
-We mainly designed this for adults and older adults who may not feel confident with online security.
+We mainly designed this for adults and older adults who may not feel confident with online security (Chen et al., 2025; Jaffee, 2024).
 
 Secondary users include family members or caregivers helping someone less technical, and general users who only occasionally receive suspicious content.
 
@@ -66,6 +68,12 @@ People respond better to clear recommendations than complicated explanations.
 QR codes can be risky because the actual destination may be hidden until the code is opened.
 
 People often trust automated security tools more than they should.
+
+In one study, the ability to tell phishing emails apart from real ones steadily declined from the youngest to the oldest participants (Jaffee, 2024).
+
+In a survey of 471 retirees, about 31% had lost money to online health scams, and those with limited digital protection skills were more likely to fall victim (Chen et al., 2025).
+
+Scams can cause money losses that can't be undone, along with depression, anxiety, and shame (Shang et al., 2022).
 
 ## Existing Tools
 
@@ -129,6 +137,12 @@ We used a design process that included:
 - Low-fidelity wireframes: every core workflow sketched without visual polish to test navigation and screen count.
 - Design system and high-fidelity screens: typography, spacing, buttons, risk badges, finding cards, and icons, applied to 34 core screens plus 38 variations.
 - Interactive Figma prototype: clickable workflows with simulated analysis, designed to test whether people understand each risk level and know what to do next.
+
+## Sketches
+
+Before building anything in Figma, we sketched our main screens on paper. These low-fidelity wireframes helped us work out the layout and flow before adding any polish.
+
+[![Ten hand-drawn low-fidelity wireframes of TrustCheck: onboarding, home, choosing a check type, QR scanner, processing, safe and suspicious results, result details, settings, and history](screenshots/low-fi-sketches.png)](screenshots/low-fi-sketches.png)
 
 ## Workflows
 
@@ -287,5 +301,13 @@ The design is Cayman, one of the free themes GitHub Pages supports. We picked it
 Here's every screen from our Figma prototype in one image, with each row being one workflow. Click it to open the full size version so you can zoom in.
 
 [![Every screen in the TrustCheck prototype, grouped into rows by workflow](screenshots/all-screens.png)](screenshots/all-screens.png)
+
+## References
+
+Chen, H., He, M., Xu, X., & Atkin, D. (2025). Examining older adults' vulnerability to online health scams: Insights from routine activity theory. *Frontiers in Public Health, 13*, 1585851. [https://doi.org/10.3389/fpubh.2025.1585851](https://doi.org/10.3389/fpubh.2025.1585851)
+
+Jaffee, M. (2024, August 12). *Older age shown as major risk factor in falling for phishing scams*. McKnight Brain Institute, University of Florida. [https://mbi.ufl.edu/2024/08/12/older-age-shown-as-major-risk-factor-in-falling-for-phishing-scams/](https://mbi.ufl.edu/2024/08/12/older-age-shown-as-major-risk-factor-in-falling-for-phishing-scams/)
+
+Shang, Y., Wu, Z., Du, X., Jiang, Y., Ma, B., & Chi, M. (2022). The psychology of the internet fraud victimization of older adults: A systematic review. *Frontiers in Psychology, 13*, 912242. [https://doi.org/10.3389/fpsyg.2022.912242](https://doi.org/10.3389/fpsyg.2022.912242)
 
 *Icons, including our shield logo, are from [Lucide](https://lucide.dev), a free open-source icon set.*
