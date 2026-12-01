@@ -32,7 +32,7 @@ TrustCheck helps bridge this gap by translating technical language into plain la
 
 ## Who We Designed For
 
-We mainly designed this for adults and older adults who may not feel confident with online security (Chen et al., 2025; Jaffee, 2024).
+We mainly designed this for adults and older adults who may not feel confident with online security (Chen et al., 2025; Pehlivanoglu et al., 2024).
 
 Secondary users include family members or caregivers helping someone less technical, and general users who only occasionally receive suspicious content.
 
@@ -69,7 +69,7 @@ QR codes can be risky because the actual destination may be hidden until the cod
 
 People often trust automated security tools more than they should.
 
-In one study, the ability to tell phishing emails apart from real ones steadily declined from the youngest to the oldest participants (Jaffee, 2024).
+In a study of 182 adults aged 18 to 90, older age predicted a greater chance of falling for phishing emails, both in a lab test and in fake phishing emails sent to participants' own inboxes (Pehlivanoglu et al., 2024).
 
 In a survey of 471 retirees, about 31% had lost money to online health scams, and those with limited digital protection skills were more likely to fall victim (Chen et al., 2025).
 
@@ -306,7 +306,7 @@ Here's every screen from our Figma prototype in one image, with each row being o
 
 Chen, H., He, M., Xu, X., & Atkin, D. (2025). Examining older adults' vulnerability to online health scams: Insights from routine activity theory. *Frontiers in Public Health, 13*, 1585851. [https://doi.org/10.3389/fpubh.2025.1585851](https://doi.org/10.3389/fpubh.2025.1585851)
 
-Jaffee, M. (2024, August 12). *Older age shown as major risk factor in falling for phishing scams*. McKnight Brain Institute, University of Florida. [https://mbi.ufl.edu/2024/08/12/older-age-shown-as-major-risk-factor-in-falling-for-phishing-scams/](https://mbi.ufl.edu/2024/08/12/older-age-shown-as-major-risk-factor-in-falling-for-phishing-scams/)
+Pehlivanoglu, D., Shoenfelt, A., Hakim, Z., Heemskerk, A., Zhen, J., Mosqueda, M., Wilson, R. C., Huentelman, M., Grilli, M. D., Turner, G., Spreng, R. N., & Ebner, N. C. (2024). Phishing vulnerability compounded by older age, apolipoprotein E e4 genotype, and lower cognition. *PNAS Nexus, 3*(8), pgae296. [https://doi.org/10.1093/pnasnexus/pgae296](https://doi.org/10.1093/pnasnexus/pgae296)
 
 Shang, Y., Wu, Z., Du, X., Jiang, Y., Ma, B., & Chi, M. (2022). The psychology of the internet fraud victimization of older adults: A systematic review. *Frontiers in Psychology, 13*, 912242. [https://doi.org/10.3389/fpsyg.2022.912242](https://doi.org/10.3389/fpsyg.2022.912242)
 
