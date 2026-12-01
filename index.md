@@ -59,15 +59,15 @@ Secondary users include family members or caregivers helping someone less techni
 
 ## What We Learned
 
-Many people do not understand technical security language.
+Many people do not understand technical security language (Felt et al., 2015).
 
-Long warnings are often ignored because they are hard to read.
+Long warnings are often ignored because they are hard to read (Felt et al., 2015).
 
-People respond better to clear recommendations than complicated explanations.
+People respond better to clear recommendations than complicated explanations (Felt et al., 2015).
 
 QR codes can be risky because the actual destination may be hidden until the code is opened.
 
-People often trust automated security tools more than they should.
+People often trust automated security tools more than they should (Parasuraman & Riley, 1997).
 
 In a study of 182 adults aged 18 to 90, older age predicted a greater chance of falling for phishing emails, both in a lab test and in fake phishing emails sent to participants' own inboxes (Pehlivanoglu et al., 2024).
 
@@ -123,11 +123,11 @@ Security awareness resources teach general concepts, but they do not help people
 
 **Action before education:**
 
-- Users see what to do first, and read the longer explanation only if they want it.
+- Users see what to do first, and read the longer explanation only if they want it (Felt et al., 2015).
 
 **Calibrated trust:**
 
-- TrustCheck never says content is "safe". It uses Lower Concern, Needs Caution, High Risk, and Unable to Verify.
+- TrustCheck never says content is "safe" (Parasuraman & Riley, 1997). It uses Lower Concern, Needs Caution, High Risk, and Unable to Verify.
 
 ## Design Process
 
@@ -305,6 +305,10 @@ Here's every screen from our Figma prototype in one image, with each row being o
 ## References
 
 Chen, H., He, M., Xu, X., & Atkin, D. (2025). Examining older adults' vulnerability to online health scams: Insights from routine activity theory. *Frontiers in Public Health, 13*, 1585851. [https://doi.org/10.3389/fpubh.2025.1585851](https://doi.org/10.3389/fpubh.2025.1585851)
+
+Felt, A. P., Ainslie, A., Reeder, R. W., Consolvo, S., Thyagaraja, S., Bettes, A., Harris, H., & Grimes, J. (2015). Improving SSL warnings: Comprehension and adherence. In *Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems (CHI '15)*. ACM. [https://doi.org/10.1145/2702123.2702442](https://doi.org/10.1145/2702123.2702442)
+
+Parasuraman, R., & Riley, V. (1997). Humans and automation: Use, misuse, disuse, abuse. *Human Factors, 39*(2), 230–253. [https://doi.org/10.1518/001872097778543886](https://doi.org/10.1518/001872097778543886)
 
 Pehlivanoglu, D., Shoenfelt, A., Hakim, Z., Heemskerk, A., Zhen, J., Mosqueda, M., Wilson, R. C., Huentelman, M., Grilli, M. D., Turner, G., Spreng, R. N., & Ebner, N. C. (2024). Phishing vulnerability compounded by older age, apolipoprotein E e4 genotype, and lower cognition. *PNAS Nexus, 3*(8), pgae296. [https://doi.org/10.1093/pnasnexus/pgae296](https://doi.org/10.1093/pnasnexus/pgae296)
 
